@@ -1,0 +1,847 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delaware Car Accident Reports | AccidentReports.com</title>
+<meta name="description" content="Get a copy of your Delaware accident report. Delaware fatal crash data, maps and records.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Overpass:wght@700;800;900&family=Instrument+Serif:ital@0;1&family=Big+Shoulders+Display:wght@800;900&family=Libre+Franklin:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.dataset.font = new URLSearchParams(location.search).get("font") || "overpass";</script>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+} }
+</script>
+</head>
+<body class="no-webgl">
+<canvas id="scene" aria-hidden="true"></canvas>
+<div class="poster" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
+<div id="labels" aria-hidden="true"></div>
+
+<header class="topbar">
+  <a class="logo" href="/">Accident<span>Reports</span><small>.com</small></a>
+  <div class="top-cta">
+    <a class="phone" href="tel:4156293438">415-629-3438</a>
+    <a class="btn primary sm" href="#get-report">Get my report</a>
+  </div>
+  <div class="progress" aria-hidden="true"><i></i></div>
+</header>
+
+<main>
+  <!-- CHAPTER 1 · NIGHT -->
+  <section id="night" class="hero">
+    <div class="hero-shade" aria-hidden="true"></div>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="/">Home</a></li>
+        <li><a href="/united-states/">United States</a></li>
+        <li aria-current="page">Delaware Car Accident Reports</li>
+      </ol>
+    </nav>
+    <h1 class="h1"><span class="h1-state">Delaware</span> <span class="h1-rest">Car Accident Reports</span></h1>
+    <div class="hero-copy">
+      <p class="updated"><i></i>Last updated October 21, 2026</p>
+      <p class="intro">If you were injured in a motor vehicle accident, you may be filing a claim. As soon as possible after the collision, you must obtain a copy of your Delaware accident report for insurance purposes. If you need to get a copy of your traffic report, the team at AccidentReports.com can help.</p>
+      <div class="actions">
+        <a class="btn primary" href="#get-report">Get my report</a>
+        <a class="btn ghost" href="#delaware">Start the story <span class="cue-arrow" aria-hidden="true">↓</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- scroll runway: the drive and the rise -->
+  <div class="drive" aria-hidden="true"></div>
+
+  <!-- (chapter 2 "How it works" sits here in the full page) -->
+
+  <!-- CHAPTER 3 · DELAWARE -->
+  <section id="delaware" class="map-chapter">
+    <div class="map-shade" aria-hidden="true"></div>
+    <div class="steps">
+      <article class="step step-lead" data-pose="state">
+        <p class="eyebrow">NHTSA FARS · 2020–2024</p>
+        <h2>Where fatal crashes happened in Delaware</h2>
+        <p class="count" aria-live="off"><span><b id="count-crashes">0</b> Fatal crashes<em>2020–2024</em></span><span><b id="count-deaths">0</b> People killed<em>489 more injured</em></span></p>
+        <p class="body">Each dot is a fatal crash in Delaware from NHTSA’s Fatality Analysis Reporting System (FARS), 2020 to 2024, placed at the latitude and longitude the investigating agency reported. The map shows 625 crashes and 672 deaths; the few crashes coded to Delaware but reported far outside it are left off. Map data © OpenStreetMap contributors.</p>
+        <dl class="mini">
+          <div><dt>After dark</dt><dd>53%</dd><dd class="n">333 of 625 crashes</dd></div>
+          <div><dt>Pedestrians killed</dt><dd>140</dd><dd class="n">21% of deaths</dd></div>
+          <div><dt>Deadliest hour</dt><dd>9p–10p</dd><dd class="n">49 crashes</dd></div>
+        </dl>
+        <div class="years" role="group" aria-label="Show crashes by year">
+          <button type="button" data-year="0" aria-pressed="true">All</button>
+          <button type="button" data-year="2020" aria-pressed="false">2020</button>
+          <button type="button" data-year="2021" aria-pressed="false">2021</button>
+          <button type="button" data-year="2022" aria-pressed="false">2022</button>
+          <button type="button" data-year="2023" aria-pressed="false">2023</button>
+          <button type="button" data-year="2024" aria-pressed="false">2024</button>
+        </div>
+        <p class="year-card" aria-live="polite"><span class="yc-label">Fatal crashes, 2020–2024</span><span class="yc-text">625 crashes and 672 deaths on the map.</span></p>
+      </article>
+
+      <article class="step" data-pose="xing">
+        <h3>Intersections with the most fatal crashes</h3>
+        <ol class="xings">
+          <li>
+            <span class="rk">1</span>
+            <b>SR-71 &amp; US-13</b>
+            <span class="tm">All in daylight · 1p, 6p</span>
+            <em><strong>2</strong> crashes · 3 deaths</em>
+          </li>
+          <li>
+            <span class="rk">2</span>
+            <b>State Fair Blvd &amp; US-13</b>
+            <span class="tm">All in daylight · 5p, 5p</span>
+            <em><strong>2</strong> crashes · 3 deaths</em>
+          </li>
+          <li>
+            <span class="rk">3</span>
+            <b>US-40 Pulaski Hwy &amp; Wilton Blvd</b>
+            <span class="tm">All after dark · 8p, 9p</span>
+            <em><strong>2</strong> crashes · 2 deaths</em>
+          </li>
+        </ol>
+      </article>
+
+      <article class="step" data-pose="roads">
+        <h3>Roads with the most fatal crashes</h3>
+        <ol class="roads">
+          <li style="--w:1.000">
+            <span class="shield us" aria-hidden="true"><span>13</span></span>
+            <b>US-13</b>
+            <em><strong>38</strong> crashes · 42 deaths</em>
+            <span class="bar" aria-hidden="true"><i></i></span>
+          </li>
+          <li style="--w:0.632">
+            <span class="shield sr" aria-hidden="true"><span>1</span></span>
+            <b>SR-1</b>
+            <em><strong>24</strong> crashes · 26 deaths</em>
+            <span class="bar" aria-hidden="true"><i></i></span>
+          </li>
+          <li style="--w:0.526">
+            <span class="shield i" aria-hidden="true"><span>95</span></span>
+            <b>I-95</b>
+            <em><strong>20</strong> crashes · 22 deaths</em>
+            <span class="bar" aria-hidden="true"><i></i></span>
+          </li>
+          <li style="--w:0.342">
+            <span class="shield i" aria-hidden="true"><span>495</span></span>
+            <b>I-495</b>
+            <em><strong>13</strong> crashes · 16 deaths</em>
+            <span class="bar" aria-hidden="true"><i></i></span>
+          </li>
+          <li style="--w:0.316">
+            <span class="shield us" aria-hidden="true"><span>113</span></span>
+            <b>US-113 Dupont Blvd</b>
+            <em><strong>12</strong> crashes · 13 deaths</em>
+            <span class="bar" aria-hidden="true"><i></i></span>
+          </li>
+        </ol>
+      </article>
+
+      <article class="step" data-pose="when">
+        <h3>When fatal crashes happen</h3>
+        <p class="body">The deadliest hour is 9p–10p and the deadliest day is Saturday. 56% of crashes with a known time happened between 6 PM and 6 AM.</p>
+        <div class="sr-only hours" role="img" aria-label="Fatal crashes by hour of day, 2020–2024. Highest: 9p–10p with 49 crashes."><i style="--h:0.449" title="12a: 22 crashes"></i><i style="--h:0.510" title="1a: 25 crashes"></i><i style="--h:0.388" title="2a: 19 crashes"></i><i style="--h:0.306" title="3a: 15 crashes"></i><i style="--h:0.204" title="4a: 10 crashes"></i><i style="--h:0.367" title="5a: 18 crashes"></i><i style="--h:0.429" title="6a: 21 crashes"></i><i style="--h:0.490" title="7a: 24 crashes"></i><i style="--h:0.327" title="8a: 16 crashes"></i><i style="--h:0.245" title="9a: 12 crashes"></i><i style="--h:0.286" title="10a: 14 crashes"></i><i style="--h:0.245" title="11a: 12 crashes"></i><i style="--h:0.367" title="12p: 18 crashes"></i><i style="--h:0.388" title="1p: 19 crashes"></i><i style="--h:0.571" title="2p: 28 crashes"></i><i style="--h:0.612" title="3p: 30 crashes"></i><i style="--h:0.633" title="4p: 31 crashes"></i><i style="--h:0.959" title="5p: 47 crashes"></i><i style="--h:0.898" title="6p: 44 crashes"></i><i style="--h:0.592" title="7p: 29 crashes"></i><i style="--h:0.878" title="8p: 43 crashes"></i><i style="--h:1.000" class="hot" title="9p: 49 crashes"></i><i style="--h:0.776" title="10p: 38 crashes"></i><i style="--h:0.796" title="11p: 39 crashes"></i></div>
+        <p class="sr-only axis"><span>12a</span><span>6a</span><span>12p</span><span>6p</span><span>12a</span></p>
+      </article>
+
+      <article class="step" data-pose="people">
+        <h3>People hurt in these crashes</h3>
+        <p class="body">672 people died and 489 more were injured, including 140 pedestrians and 20 cyclists killed.</p>
+        <ul class="sr-only hbars"><li><span>Killed</span><b>672</b><i style="--w:1.000"></i></li><li><span>Serious injury</span><b>156</b><i style="--w:0.232"></i></li><li><span>Minor injury</span><b>275</b><i style="--w:0.409"></i></li><li><span>Possible injury</span><b>58</b><i style="--w:0.086"></i></li></ul>
+        <p class="src">Everyone involved in these fatal crashes, by the most serious injury recorded.</p>
+      </article>
+
+      <article class="step" data-pose="vehicles">
+        <h3>Vehicles involved</h3>
+        <p class="body">Cars were in the most fatal crashes; motorcycles and mopeds were in 97.</p>
+        <ul class="sr-only hbars"><li><span>Car</span><b>424</b><i style="--w:1.000"></i></li><li><span>SUV</span><b>224</b><i style="--w:0.528"></i></li><li><span>Pickup truck</span><b>119</b><i style="--w:0.281"></i></li><li><span>Motorcycle or moped</span><b>97</b><i style="--w:0.229"></i></li><li><span>Large truck</span><b>67</b><i style="--w:0.158"></i></li><li><span>Van</span><b>27</b><i style="--w:0.064"></i></li><li><span>Bus</span><b>4</b><i style="--w:0.009"></i></li></ul>
+        <p class="src">Every vehicle in these fatal crashes, by body type.</p>
+        <p class="src">Source: NHTSA FARS Annual Report Files 2020-2024 (accident.csv), 2020–2024. Fatal crashes only (FARS covers every crash in which someone died within 30 days); an intersection is listed when two or more fatal crashes were reported at the same pair of roads. Map © OpenStreetMap contributors, OpenFreeMap.</p>
+      </article>
+
+      <article class="step step-facts" data-pose="facts">
+        <h2 class="facts-title">Delaware quick facts</h2>
+        <ul class="facts">
+          <li><strong>Traffic deaths, 2025 (early estimate):</strong> 116, a change of -7.9% from 126 in 2024 (NHTSA DOT HS 813 800, Table 3).</li>
+          <li><strong>Fatality rate, 2025 (early estimate):</strong> 1.21 deaths per 100 million vehicle miles traveled, compared with 1.28 in 2024.</li>
+          <li><strong>Latest fatal crash in the 2024 file:</strong> Dec 27, 2024, on WILTON BLVD at OLD FORGE ROAD, New Castle County.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="compare" class="compare" aria-labelledby="cmp-title">
+    <div class="cmp-wrap">
+      <header class="cmp-head">
+        <p class="eyebrow">Delaware vs. the nation</p>
+        <h2 id="cmp-title">Delaware compared with the United States</h2>
+        <p class="cmp-intro">The bars compare Delaware's traffic fatality rate and death count with the national figures, using the same NHTSA table for every row. The 2025 figures are early estimates.</p>
+      </header>
+      <div class="cmp-groups">
+        <div class="cmp-group">
+          <h3>Deaths per 100 million vehicle miles traveled</h3>
+            <div class="cmp-row">
+              <span class="cmp-lab">Delaware, 2024</span>
+              <span class="cmp-track" role="img" aria-label="Delaware, 2024: 1.28"><span class="cmp-fill" style="--w:0.8533"></span></span>
+              <span class="cmp-val">1.28</span>
+            </div>
+            <div class="cmp-row is-focus">
+              <span class="cmp-lab">Delaware, 2025 (early estimate)</span>
+              <span class="cmp-track" role="img" aria-label="Delaware, 2025 (early estimate): 1.21"><span class="cmp-fill" style="--w:0.8067"></span></span>
+              <span class="cmp-val">1.21</span>
+            </div>
+            <div class="cmp-row is-us">
+              <span class="cmp-lab">United States, 2024</span>
+              <span class="cmp-track" role="img" aria-label="United States, 2024: 1.19"><span class="cmp-fill" style="--w:0.7933"></span></span>
+              <span class="cmp-val">1.19</span>
+            </div>
+            <div class="cmp-row is-us">
+              <span class="cmp-lab">United States, 2025 (early estimate)</span>
+              <span class="cmp-track" role="img" aria-label="United States, 2025 (early estimate): 1.10"><span class="cmp-fill" style="--w:0.7333"></span></span>
+              <span class="cmp-val">1.10</span>
+            </div>
+          <p class="cmp-src">Source: <a href="https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813800" rel="noopener" target="_blank">NHTSA, Early Estimate of Motor Vehicle Traffic Fatalities and Fatality Rate in 2025 (DOT HS 813 800, April 2026), Table 3</a></p>
+        </div>
+        <div class="cmp-group">
+          <h3>Traffic deaths in Delaware</h3>
+            <div class="cmp-row">
+              <span class="cmp-lab">2024</span>
+              <span class="cmp-track" role="img" aria-label="2024: 126"><span class="cmp-fill" style="--w:1.0000"></span></span>
+              <span class="cmp-val">126</span>
+            </div>
+            <div class="cmp-row is-focus">
+              <span class="cmp-lab">2025 (early estimate)</span>
+              <span class="cmp-track" role="img" aria-label="2025 (early estimate): 116"><span class="cmp-fill" style="--w:0.9206"></span></span>
+              <span class="cmp-val">116</span>
+            </div>
+          <p class="cmp-src">Source: <a href="https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813800" rel="noopener" target="_blank">NHTSA, Early Estimate of Motor Vehicle Traffic Fatalities and Fatality Rate in 2025 (DOT HS 813 800, April 2026), Table 3</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="get-report" class="get-report" aria-labelledby="gr-title">
+    <div class="gr-wrap">
+      <div class="gr-copy">
+        <p class="eyebrow">Your report</p>
+        <h2 id="gr-title">Get your Delaware accident report</h2>
+        <p class="gr-sub">Get Your Delaware Crash Report Online Today</p>
+        <section class="gr-stats" aria-label="Delaware traffic crash figures, 2025 early estimate and 2024">
+          <ul>
+            <li class="gr-stat">
+              <p class="gr-val"><span data-count="116" data-dec="0" data-suf="">116</span><button type="button" class="tip" aria-label="Source">i<span role="tooltip">Source: NHTSA, Early Estimate of Motor Vehicle Traffic Fatalities and Fatality Rate in 2025 (DOT HS 813 800, April 2026), Table 3, state estimates</span></button></p>
+              <p class="gr-lab">Traffic deaths in Delaware, 2025 (early estimate)</p>
+            </li>
+            <li class="gr-stat">
+              <p class="gr-val"><span data-count="-7.9" data-dec="1" data-suf="%">-7.9%</span><button type="button" class="tip" aria-label="Source">i<span role="tooltip">Source: NHTSA, Early Estimate of Motor Vehicle Traffic Fatalities and Fatality Rate in 2025 (DOT HS 813 800, April 2026), Table 3, state estimates</span></button></p>
+              <p class="gr-lab">Change in Delaware traffic deaths from 2024 (126 deaths)</p>
+            </li>
+            <li class="gr-stat">
+              <p class="gr-val"><span data-count="1.21" data-dec="2" data-suf="">1.21</span><button type="button" class="tip" aria-label="Source">i<span role="tooltip">Source: NHTSA, Early Estimate of Motor Vehicle Traffic Fatalities and Fatality Rate in 2025 (DOT HS 813 800, April 2026), Table 3, state estimates</span></button></p>
+              <p class="gr-lab">Deaths per 100 million vehicle miles traveled in Delaware, 2025 (early estimate; 1.28 in 2024)</p>
+            </li>
+            <li class="gr-stat">
+              <p class="gr-val"><span data-count="121" data-dec="0" data-suf="">121</span><button type="button" class="tip" aria-label="Source">i<span role="tooltip">Source: NHTSA FARS 2024 Annual Report File</span></button></p>
+              <p class="gr-lab">Fatal crashes in FARS, Delaware, 2024</p>
+            </li>
+          </ul>
+          <p class="gr-note">2025 figures are NHTSA's early estimate (<a href="https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813800" rel="noopener" target="_blank">DOT HS 813 800, April 2026</a>) and will be revised when the 2025 Annual Report File is released in early 2027. Crash-level figures are from the NHTSA FARS 2024 Annual Report File, the latest year published.</p>
+          <p class="gr-updated"><i></i>Last updated October 21, 2026</p>
+        </section>
+      </div>
+      <div class="gr-form">
+        <div class="gr-card">
+          <iframe src="https://link.caseengine.ai/widget/form/qWaRvzIJE5p7lr5FfDiC?state_of_accident=Delaware" id="inline-qWaRvzIJE5p7lr5FfDiC" title="Organic AccidentReports.com Form" data-layout="{'id':'INLINE'}" data-trigger-type="alwaysShow" data-activation-type="alwaysActivated" data-deactivation-type="neverDeactivate" data-form-name="Organic AccidentReports.com Form" data-layout-iframe-id="inline-qWaRvzIJE5p7lr5FfDiC" data-form-id="qWaRvzIJE5p7lr5FfDiC" data-height="711"></iframe>
+        </div>
+        <p class="gr-legal">This website is a pooled attorney advertisement. AccidentReports.com is not a law firm or a lawyer referral service, and nothing on this site is legal advice. <a href="/disclaimer/">Disclaimer</a></p>
+      </div>
+    </div>
+  </section>
+  <section id="search" class="srch" aria-labelledby="srch-title">
+    <div class="srch-bg" aria-hidden="true"></div>
+    <div class="srch-wrap">
+      <div class="srch-a">
+        <p class="eyebrow">Online search</p>
+        <h2 id="srch-title">Search for Your Delaware Crash Report</h2>
+        <p>At AccidentReports.com, you can take advantage of our crash report information center and search for your collision report as soon as it&#8217;s available. Searches are fast and simple. Get started now by filling out the form on this page and submitting your accident information to get assistance.</p>
+        <a class="btn primary" href="#get-report">Obtain a Copy of Your Collision Report Now</a>
+      </div>
+      <div class="srch-b">
+        <div class="sc" aria-hidden="true">
+          <div class="sc-top"><span></span><span></span><span></span><em>Delaware crash report search</em></div>
+          <div class="sc-field"><label>Crash date</label><div class="sc-in" data-v="12 / 18 / 2024"></div></div>
+          <div class="sc-field"><label>County</label><div class="sc-in" data-v="Sussex County"></div></div>
+          <div class="sc-field"><label>Responding agency</label><div class="sc-in" data-v="Delaware State Police"></div></div>
+          <div class="sc-bar"><i></i></div>
+          <div class="sc-status"><b></b><span>Searching Delaware records</span></div>
+        </div>
+        <div class="rm" id="srch-more"><p>If you were injured in a motor vehicle accident you may not be able to pick up your crash report in person and you don&#8217;t have time to wait for your report to arrive in the mail. That&#8217;s where AccidentReports.com comes in. At AccidentReports.com, you can take advantage of our crash report information center and search for a copy of your traffic report as soon as it&#8217;s available. Searching for your collision report has never been faster, safer, or easier. Start your search now by filling out the form on this page and submitting your accident information.</p></div>
+        <button type="button" class="rm-btn" aria-expanded="false" aria-controls="srch-more">Read more</button>
+        <a class="srch-link" href="#get-report">Fill Out the Form on this Page to Begin Your Online Accident Report Search <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="inter" id="i-dark" aria-label="After dark: 53%">
+    <div class="inter-wrap">
+      <div class="inter-copy">
+        <p class="inter-l">After dark</p>
+        <p class="inter-big" data-final="53%">53%</p>
+        <p class="inter-note">333 of 625 crashes</p>
+        <p class="inter-cap">Each dot is one fatal crash in Delaware. The lit ones happened after dark.<br><span>Source: NHTSA FARS, 2020–2024</span></p>
+      </div>
+      <canvas class="inter-cv" aria-hidden="true"></canvas>
+    </div>
+  </section>
+
+  <section id="required" class="req" aria-labelledby="req-title">
+    <div class="req-wrap">
+      <div class="req-main">
+        <p class="eyebrow">The law</p>
+        <h2 id="req-title">When Is a Delaware Crash Report Required?</h2>
+        <div class="req-prose">
+          <p>In Delaware, the driver must immediately report a crash to the police agency with jurisdiction where it happened when the crash injures or kills anyone, when it happens on a public highway and causes apparent property damage of $2,000 or more, or when a driver appears to be impaired by alcohol or drugs (21&nbsp;Del.&nbsp;C.&nbsp;§&nbsp;4203).</p>
+          <ol class="req-triggers" aria-label="A report is required when">
+            <li><span class="rt-n">01</span><b>Anyone is injured<br>or killed</b></li>
+            <li><span class="rt-n">02</span><b>$2,000+ property damage<br>on a public highway</b></li>
+            <li><span class="rt-n">03</span><b>A driver appears impaired<br>by alcohol or drugs</b></li>
+          </ol>
+          <p>Police complete the State of Delaware Uniform Traffic Collision Report for every reported crash that meets those conditions. You may also report a smaller crash voluntarily.</p>
+          <p>Stay at the scene, check whether anyone is hurt, and exchange names, addresses, driver&#8217;s license, registration and insurance details with the other drivers. If police respond, the officer will ask what led up to the crash and record everyone&#8217;s information, and all of it goes into the crash report.</p>
+        </div>
+      </div>
+      <aside class="req-doc" aria-label="What the crash report contains">
+        <div class="rp">
+          <div class="rp-head">
+            <div><span class="rp-tag">State of Delaware</span><span class="rp-title">Uniform Traffic Collision Report</span></div>
+            <span class="rp-seal" aria-hidden="true">DE</span>
+          </div>
+          <p class="rp-sec"><span>A</span><strong>The crash report will contain the following information regarding traffic collisions:</strong></p>
+          <ul class="rp-grid">
+            <li><span class="ff-l">Date and time of the accident</span><span class="ff-v" aria-hidden="true"></span></li>
+            <li><span class="ff-l">Location of the accident</span><span class="ff-v" aria-hidden="true"></span></li>
+            <li class="wide"><span class="ff-l">Property damage descriptions</span><span class="ff-v" aria-hidden="true"></span></li>
+          </ul>
+          <p class="rp-sec"><span>B</span><strong>Identifying information regarding all of the parties involved including witnesses, such as:</strong></p>
+          <ul class="rp-grid">
+            <li><span class="ff-l">Proof of insurance</span><span class="ff-v" aria-hidden="true"></span></li>
+            <li><span class="ff-l">Vehicle ownership and registration</span><span class="ff-v" aria-hidden="true"></span></li>
+            <li class="wide"><span class="ff-l">Phone number, address, and full names of all parties involved</span><span class="ff-v" aria-hidden="true"></span></li>
+          </ul>
+          <div class="rp-extra" aria-hidden="true">
+            <div class="rp-box"><span class="ff-l">Narrative</span><i></i><i></i><i></i></div>
+            <div class="rp-box rp-diagram"><span class="ff-l">Diagram</span><svg viewBox="0 0 120 60"><path d="M0 30H120M60 0V60" stroke="#b7bfd0" stroke-width="6" fill="none"/><rect x="34" y="24" width="16" height="9" rx="2" fill="#d8232a"/><rect x="62" y="12" width="9" height="16" rx="2" fill="#3a4466"/><path d="M53 28l6-5" stroke="#d8232a" stroke-width="1.5"/></svg></div>
+          </div>
+        </div>
+        <p class="rd-foot">The form will also include a narrative description concerning the facts surrounding the accident, as well as a simple diagram of the accident scene, the police officer&#8217;s name, identification number, and police agency.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="traffic-cameras" class="cams" aria-labelledby="cams-title">
+    <div class="amb amb-grid" aria-hidden="true"></div>
+    <div class="cams-wrap">
+      <header class="cams-head">
+        <div>
+          <p class="eyebrow">Watch the road</p>
+          <h2 id="cams-title">Traffic cameras at Delaware&#39;s crash spots</h2>
+          <p class="cams-intro">These DelDOT cameras in Delaware sit where the most people were hurt in crashes in 2025, counted within 250 meters of each camera.</p>
+        </div>
+        <a class="btn ghost cams-go" href="https://deldot.gov/map/index.shtml?tab=TrafficCameras" rel="noopener" target="_blank">See these cameras live on DelDOT <span aria-hidden="true">↗</span></a>
+      </header>
+      <ol class="cams-grid">
+          <li class="cam">
+            <div class="cam-frame" aria-hidden="true"><span class="cam-id">CAM 01</span><span class="cam-src">DelDOT</span><span class="cam-cross"><span class="cam-ring"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="cam-big">22</span><span class="cam-r">250 m</span></span></div>
+            <div class="cam-meta"><span class="cam-n">1</span><span class="cam-name">King St at 10th St</span><span class="cam-v"><b>22</b> injury crashes<small>within 250 m, 2025</small></span></div>
+          </li>
+          <li class="cam">
+            <div class="cam-frame" aria-hidden="true"><span class="cam-id">CAM 02</span><span class="cam-src">DelDOT</span><span class="cam-cross"><span class="cam-ring"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="cam-big">21</span><span class="cam-r">250 m</span></span></div>
+            <div class="cam-meta"><span class="cam-n">2</span><span class="cam-name">Lancaster Ave at Jackson St</span><span class="cam-v"><b>21</b> injury crashes<small>within 250 m, 2025</small></span></div>
+          </li>
+          <li class="cam">
+            <div class="cam-frame" aria-hidden="true"><span class="cam-id">CAM 03</span><span class="cam-src">DelDOT</span><span class="cam-cross"><span class="cam-ring"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="cam-big">21</span><span class="cam-r">250 m</span></span></div>
+            <div class="cam-meta"><span class="cam-n">3</span><span class="cam-name">4th St at Washington St</span><span class="cam-v"><b>21</b> injury crashes<small>within 250 m, 2025</small></span></div>
+          </li>
+          <li class="cam">
+            <div class="cam-frame" aria-hidden="true"><span class="cam-id">CAM 04</span><span class="cam-src">DelDOT</span><span class="cam-cross"><span class="cam-ring"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="cam-big">20</span><span class="cam-r">250 m</span></span></div>
+            <div class="cam-meta"><span class="cam-n">4</span><span class="cam-name">2nd St at King St</span><span class="cam-v"><b>20</b> injury crashes<small>within 250 m, 2025</small></span></div>
+          </li>
+          <li class="cam">
+            <div class="cam-frame" aria-hidden="true"><span class="cam-id">CAM 05</span><span class="cam-src">DelDOT</span><span class="cam-cross"><span class="cam-ring"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="cam-big">19</span><span class="cam-r">250 m</span></span></div>
+            <div class="cam-meta"><span class="cam-n">5</span><span class="cam-name">DE 273 at DE 1 SB Off Ramp</span><span class="cam-v"><b>19</b> injury crashes<small>within 250 m, 2025</small></span></div>
+          </li>
+          <li class="cam">
+            <div class="cam-frame" aria-hidden="true"><span class="cam-id">CAM 06</span><span class="cam-src">DelDOT</span><span class="cam-cross"><span class="cam-ring"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="cam-big">19</span><span class="cam-r">250 m</span></span></div>
+            <div class="cam-meta"><span class="cam-n">6</span><span class="cam-name">Walnut St at 11th St</span><span class="cam-v"><b>19</b> injury crashes<small>within 250 m, 2025</small></span></div>
+          </li>
+      </ol>
+      <p class="cams-note">Cameras: <a href="https://deldot.gov/map/index.shtml?tab=TrafficCameras" rel="noopener" target="_blank">DelDOT</a>. Crashes: Delaware Public Crash Data (Delaware State Police via data.delaware.gov), 2025, crashes with an injury or a death. These cameras are live only and the state does not record them, so they cannot show a past crash. The police report is the record of what happened.</p>
+    </div>
+  </section>
+
+  <section class="inter" id="i-ped" aria-label="Pedestrians killed: 140">
+    <div class="inter-wrap">
+      <div class="inter-copy">
+        <p class="inter-l">Pedestrians killed</p>
+        <p class="inter-big" data-final="140">140</p>
+        <p class="inter-note">21% of deaths</p>
+        <p class="inter-cap">Each dot is one person killed. The red ones were on foot.<br><span>Source: NHTSA FARS, 2020–2024</span></p>
+      </div>
+      <canvas class="inter-cv" aria-hidden="true"></canvas>
+    </div>
+  </section>
+
+  <section id="records" class="recs" aria-labelledby="recs-title">
+    <div class="amb amb-paper" aria-hidden="true"></div>
+    <div class="recs-wrap">
+      <header class="recs-head">
+        <p class="eyebrow">NHTSA FARS · 2024</p>
+        <h2 id="recs-title">Delaware Fatal Car Crashes on Record</h2>
+        <p class="recs-intro">These are fatal crashes in Delaware recorded in NHTSA's Fatality Analysis Reporting System (FARS) for 2024, the latest year NHTSA has published crash-level data. FARS counts 121 fatal crashes and 126 deaths in Delaware that year; the table lists the 25 most recent, newest first. The 2024 file is NHTSA's Annual Report File and can still be revised. A dash means the field was not reported or the crash happened outside city limits.</p>
+      </header>
+      <div class="recs-card">
+        <div class="recs-bar">
+          <div class="recs-title"><h3>Delaware fatal crash records</h3><span class="recs-badge">25 crashes, 2024</span></div>
+          <div class="recs-tools">
+            <div class="recs-chips" role="group" aria-label="Filter by county">
+              <button type="button" class="on" data-county="">All</button><button type="button" data-county="New Castle">New Castle</button><button type="button" data-county="Kent">Kent</button><button type="button" data-county="Sussex">Sussex</button>
+            </div>
+            <label class="recs-search"><span class="sr-only">Search records</span><input type="search" placeholder="Search counties, cities, roads..."></label>
+          </div>
+        </div>
+        <div class="recs-scroll" tabindex="0">
+          <table class="recs-table">
+            <thead><tr><th scope="col">Case number</th><th scope="col">County</th><th scope="col">City</th><th scope="col">Crash date</th><th scope="col">Time</th><th scope="col">Road / Highway</th><th scope="col">Collision type</th><th scope="col">Fatalities</th></tr></thead>
+            <tbody>
+            <tr data-county="New Castle">
+              <td class="rc-id" data-label="Case number">100123</td>
+              <td data-label="County" data-city="New Castle">New Castle</td>
+              <td data-label="City">New Castle</td>
+              <td data-label="Crash date" data-time="14:13" class="rc-date">Dec 27, 2024</td>
+              <td data-label="Time" class="rc-time">14:13</td>
+              <td data-label="Road / Highway" class="rc-road">WILTON BLVD at OLD FORGE ROAD</td>
+              <td data-label="Collision type"><span class="rc-type is-ped">Single/non-collision: Pedestrian</span></td>
+              <td data-label="Fatalities" class="rc-fat">1</td>
+            </tr>
+            <tr data-county="Sussex">
+              <td class="rc-id" data-label="Case number">100122</td>
+              <td data-label="County" data-city="Lincoln">Sussex</td>
+              <td data-label="City">Lincoln</td>
+              <td data-label="Crash date" data-time="03:38" class="rc-date">Dec 25, 2024</td>
+              <td data-label="Time" class="rc-time is-night">03:38</td>
+              <td data-label="Road / Highway" class="rc-road">CUBBAGE POND RD</td>
+              <td data-label="Collision type"><span class="rc-type is-ped">Single/non-collision: Pedestrian</span></td>
+              <td data-label="Fatalities" class="rc-fat">1</td>
+            </tr>
+            <tr data-county="New Castle">
+              <td class="rc-id" data-label="Case number">100121</td>
+              <td data-label="County" data-city="Wilmington">New Castle</td>
+              <td data-label="City">Wilmington</td>
+              <td data-label="Crash date" data-time="19:28" class="rc-date">Dec 24, 2024</td>
+              <td data-label="Time" class="rc-time is-night">19:28</td>
+              <td data-label="Road / Highway" class="rc-road">THOMPSON BRIDGE RD</td>
+              <td data-label="Collision type"><span class="rc-type">Front-to-Front</span></td>
+              <td data-label="Fatalities" class="rc-fat">1</td>
+            </tr>
+            <tr data-county="Kent">
+              <td class="rc-id" data-label="Case number">100120</td>
+              <td data-label="County" data-city="Camden">Kent</td>
+              <td data-label="City">Camden</td>
+              <td data-label="Crash date" data-time="17:58" class="rc-date">Dec 21, 2024</td>
+              <td data-label="Time" class="rc-time">17:58</td>
+              <td data-label="Road / Highway" class="rc-road">S CAESAR RODNEY AVE at E PEACH ST</td>
+              <td data-label="Collision type"><span class="rc-type is-ped">Single/non-collision: Pedestrian</span></td>
+              <td data-label="Fatalities" class="rc-fat">1</td>
+            </tr>
+            <tr data-county="Sussex">
+              <td class="rc-id" data-label="Case number">100119</td>
+              <td data-label="County" data-city="—">Sussex</td>
+              <td data-label="City">—</td>
+              <td data-label="Crash date" data-time="09:55" class="rc-date">Dec 18, 2024</td>
+              <td data-label="Time" class="rc-time">09:55</td>
+              <td data-label="Road / Highway" class="rc-road">US-113 DUPONT BLVD NORTHBOUND</td>
+              <td data-label="Collision type"><span class="rc-type">Single/non-collision: Tree (Standing Only)</span></td>
+              <td data-label="Fatalities" class="rc-fat">1</td>
+            </tr>
+            <tr data-county="New Castle">
+              <td class="rc-id" data-label="Case number">100118</td>
+              <td data-label="County" data-city="New Castle">New Castle</td>
+              <td data-label="City">New Castle</td>
+              <td data-label="Crash date" data-time="23:16" class="rc-date">Dec 7, 2024</td>
+              <td data-label="Time" class="rc-time is-night">23:16</td>
+              <td data-label="Road / Highway" class="rc-road">US-13 N DUPONT HWY</td>
+              <td data-label="Collision type"><span class="rc-type is-ped">Single/non-collision: Pedestrian</span></td>
+              <td data-label="Fatalities" class="rc-fat">1</td>
+            </tr>
+            <tr data-county="Sussex">
+              <td class="rc-id" data-label="Case number">100117</td>
+              <td data-label="County" data-city="—">Sussex</td>
+              <td data-label="City">—</td>
+              <td data-label="Crash date" data-time="17:56" class="rc-date">Dec 6, 2024</td>
+              <td data-label="Time" class="rc-time">17:56</td>
+              <td data-label="Road / Highway" class="rc-road">SR-5 HARBESON RD at COOL SPRING RD</td>
+              <td data-label="Collision type"><span class="rc-type">Angle</span></td>
+              <td data-label="Fatalities" class="rc-fat">1</td>
+            </tr>
+            <tr data-county="New Castle">
+              <td class="rc-id" data-label="Case number">100115</td>
+              <td data-label="County" data-city="—">New Castle</td>
+              <td data-label="City">—</td>
+              <td data-label="Crash date" data-time="17:31" class="rc-date">Dec 5, 2024</td>
+              <td data-label="Time" class="rc-time">17:31</td>
+              <td data-label="Road / Highway" class="rc-road">US-13 GOVENOR PRINTZ BLVD</td>
+              <td data-label="Collision type"><span class="rc-type is-ped">Single/non-collision: Pedestrian</span></td>
+              <td data-label="Fatalities" class="rc-fat">1</td>
+            </tr>
+            <tr data-county="New Castle">
+              <td class="rc-id" data-label="Case number">100116</td>
+              <td data-label="County" data-city="Wilmington">New Castle</td>
+              <td data-label="City">Wilmington</td>
+              <td data-label="Crash date" data-time="10:20" class="rc-date">Dec 5, 2024</td>
+              <td data-label="Time" class="rc-time">10:20</td>
+              <td data-label="Road / Highway" class="rc-road">E LEA BLVD at COLONY BLVD</td>
+              <td data-label="Collision type"><span class="rc-type">Angle</span></td>
+              <td data-label="Fatalities" class="rc-fat">1</td>
+            </tr>
+            <tr data-county="Kent">
+              <td class="rc-id" data-label="Case number">100114</td>
+              <td data-label="County" data-city="—">Kent</td>
+              <td data-label="City">—</td>
+              <td data-label="Crash date" data-time="11:24" class="rc-date">Nov 24, 2024</td>
+              <td data-label="Time" class="rc-time">11:24</td>
+              <td data-label="Road / Highway" class="rc-road">SHAWS CORNER RD</td>
+              <td data-label="Collision type"><span class="rc-type">Single/non-collision: Rollover/Overturn</span></td>
+              <td data-label="Fatalities" class="rc-fat">1</td>
+            </tr>
+            <tr data-county="Kent">
+              <td class="rc-id" data-label="Case number">100113</td>
+              <td data-label="County" data-city="Dover">Kent</td>
+              <td data-label="City">Dover</td>
+              <td data-label="Crash date" data-time="19:03" class="rc-date">Nov 19, 2024</td>
+              <td data-label="Time" class="rc-time is-night">19:03</td>
+              <td data-label="Road / Highway" class="rc-road">US-13 N DUPONT HWY</td>
+              <td data-label="Collision type"><span class="rc-type is-ped">Single/non-collision: Pedestrian</span></td>
+              <td data-label="Fatalities" class="rc-fat">1</td>
+            </tr>
+            <tr data-county="New Castle">
+              <td class="rc-id" data-label="Case number">100111</td>
+              <td data-label="County" data-city="Bear">New Castle</td>
+              <td data-label="City">Bear</td>
+              <td data-label="Crash date" data-time="20:48" class="rc-date">Nov 6, 2024</td>
+              <td data-label="Time" class="rc-time is-night">20:48</td>
+              <td data-label="Road / Highway" class="rc-road">US-40 PULASKI HWY</td>
+              <td data-label="Collision type"><span class="rc-type is-ped">Single/non-collision: Pedestrian</span></td>
+              <td data-label="Fatalities" class="rc-fat">1</td>
+            </tr>
+            <tr data-county="New Castle">
+              <td class="rc-id" data-label="Case number">100110</td>
+              <td data-label="County" data-city="—">New Castle</td>
+              <td data-label="City">—</td>
+              <td data-label="Crash date" data-time="21:57" class="rc-date">Nov 5, 2024</td>
+              <td data-label="Time" class="rc-time is-night">21:57</td>
+              <td data-label="Road / Highway" class="rc-road">SALEM CHURCH RD</td>
+              <td data-label="Collision type"><span class="rc-type">Single/non-collision: Culvert</span></td>
+              <td data-label="Fatalities" class="rc-fat">1</td>
+            </tr>
+            <tr data-county="Sussex">
+              <td class="rc-id" data-label="Case number">100109</td>
+              <td data-label="County" data-city="—">Sussex</td>
+              <td data-label="City">—</td>
+              <td data-label="Crash date" data-time="20:16" class="rc-date">Nov 4, 2024</td>
+              <td data-label="Time" class="rc-time is-night">20:16</td>
+              <td data-label="Road / Highway" class="rc-road">SR-13 SUSSEX HWY at OCELS RD</td>
+              <td data-label="Collision type"><span class="rc-type">Angle</span></td>
+              <td data-label="Fatalities" class="rc-fat">1</td>
+            </tr>
+            <tr data-county="New Castle">
+              <td class="rc-id" data-label="Case number">100108</td>
+              <td data-label="County" data-city="Wilmington">New Castle</td>
+              <td data-label="City">Wilmington</td>
+              <td data-label="Crash date" data-time="19:40" class="rc-date">Nov 4, 2024</td>
+              <td data-label="Time" class="rc-time is-night">19:40</td>
+              <td data-label="Road / Highway" class="rc-road">SR-4 SOUTH MARYLAND AVE</td>
+              <td data-label="Collision type"><span class="rc-type">Angle</span></td>
+              <td data-label="Fatalities" class="rc-fat">1</td>
+            </tr>
+            <tr data-county="Sussex">
+              <td class="rc-id" data-label="Case number">100107</td>
+              <td data-label="County" data-city="—">Sussex</td>
+              <td data-label="City">—</td>
+              <td data-label="Crash date" data-time="18:14" class="rc-date">Nov 2, 2024</td>
+              <td data-label="Time" class="rc-time is-night">18:14</td>
+              <td data-label="Road / Highway" class="rc-road">US-113 DUPONT BLVD at CRICKETT ST</td>
+              <td data-label="Collision type"><span class="rc-type">Single/non-collision: Non-Motorist on Personal Conveyance</span></td>
+              <td data-label="Fatalities" class="rc-fat">1</td>
+            </tr>
+            <tr data-county="Kent">
+              <td class="rc-id" data-label="Case number">100112</td>
+              <td data-label="County" data-city="Camden">Kent</td>
+              <td data-label="City">Camden</td>
+              <td data-label="Crash date" data-time="16:35" class="rc-date">Oct 31, 2024</td>
+              <td data-label="Time" class="rc-time">16:35</td>
+              <td data-label="Road / Highway" class="rc-road">WESTVILLE RD</td>
+              <td data-label="Collision type"><span class="rc-type">Single/non-collision: Utility Pole/Light Support</span></td>
+              <td data-label="Fatalities" class="rc-fat">1</td>
+            </tr>
+            <tr data-county="New Castle">
+              <td class="rc-id" data-label="Case number">100106</td>
+              <td data-label="County" data-city="New Castle">New Castle</td>
+              <td data-label="City">New Castle</td>
+              <td data-label="Crash date" data-time="21:03" class="rc-date">Oct 29, 2024</td>
+              <td data-label="Time" class="rc-time is-night">21:03</td>
+              <td data-label="Road / Highway" class="rc-road">US-I95</td>
+              <td data-label="Collision type"><span class="rc-type is-ped">Single/non-collision: Pedestrian</span></td>
+              <td data-label="Fatalities" class="rc-fat">1</td>
+            </tr>
+            <tr data-county="New Castle">
+              <td class="rc-id" data-label="Case number">100105</td>
+              <td data-label="County" data-city="—">New Castle</td>
+              <td data-label="City">—</td>
+              <td data-label="Crash date" data-time="17:21" class="rc-date">Oct 21, 2024</td>
+              <td data-label="Time" class="rc-time">17:21</td>
+              <td data-label="Road / Highway" class="rc-road">US-40 PULASKI HWY</td>
+              <td data-label="Collision type"><span class="rc-type">Single/non-collision: Pedalcyclist</span></td>
+              <td data-label="Fatalities" class="rc-fat">1</td>
+            </tr>
+            <tr data-county="New Castle">
+              <td class="rc-id" data-label="Case number">100104</td>
+              <td data-label="County" data-city="Newark">New Castle</td>
+              <td data-label="City">Newark</td>
+              <td data-label="Crash date" data-time="19:11" class="rc-date">Oct 17, 2024</td>
+              <td data-label="Time" class="rc-time is-night">19:11</td>
+              <td data-label="Road / Highway" class="rc-road">SR-72 PAPER MILL RD at CORNER KETCH RD</td>
+              <td data-label="Collision type"><span class="rc-type">Front-to-Front</span></td>
+              <td data-label="Fatalities" class="rc-fat">1</td>
+            </tr>
+            <tr data-county="Sussex">
+              <td class="rc-id" data-label="Case number">100103</td>
+              <td data-label="County" data-city="—">Sussex</td>
+              <td data-label="City">—</td>
+              <td data-label="Crash date" data-time="04:51" class="rc-date">Oct 16, 2024</td>
+              <td data-label="Time" class="rc-time is-night">04:51</td>
+              <td data-label="Road / Highway" class="rc-road">SR-36 SHAWNEE RD</td>
+              <td data-label="Collision type"><span class="rc-type">Single/non-collision: Other Object (not fixed)</span></td>
+              <td data-label="Fatalities" class="rc-fat">1</td>
+            </tr>
+            <tr data-county="Sussex">
+              <td class="rc-id" data-label="Case number">100101</td>
+              <td data-label="County" data-city="—">Sussex</td>
+              <td data-label="City">—</td>
+              <td data-label="Crash date" data-time="00:13" class="rc-date">Oct 13, 2024</td>
+              <td data-label="Time" class="rc-time is-night">00:13</td>
+              <td data-label="Road / Highway" class="rc-road">29110 STOCKLEY ROAD</td>
+              <td data-label="Collision type"><span class="rc-type">Single/non-collision: Mail Box</span></td>
+              <td data-label="Fatalities" class="rc-fat">1</td>
+            </tr>
+            <tr data-county="New Castle">
+              <td class="rc-id" data-label="Case number">100100</td>
+              <td data-label="County" data-city="New Castle">New Castle</td>
+              <td data-label="City">New Castle</td>
+              <td data-label="Crash date" data-time="04:18" class="rc-date">Oct 12, 2024</td>
+              <td data-label="Time" class="rc-time is-night">04:18</td>
+              <td data-label="Road / Highway" class="rc-road">I-95 DELAWARE TPKE</td>
+              <td data-label="Collision type"><span class="rc-type">Single/non-collision: Parked Motor Vehicle</span></td>
+              <td data-label="Fatalities" class="rc-fat">1</td>
+            </tr>
+            <tr data-county="New Castle">
+              <td class="rc-id" data-label="Case number">100102</td>
+              <td data-label="County" data-city="Newark">New Castle</td>
+              <td data-label="City">Newark</td>
+              <td data-label="Crash date" data-time="19:26" class="rc-date">Oct 11, 2024</td>
+              <td data-label="Time" class="rc-time is-night">19:26</td>
+              <td data-label="Road / Highway" class="rc-road">SR-4 E CHESTNUT HILL ROAD</td>
+              <td data-label="Collision type"><span class="rc-type is-ped">Single/non-collision: Pedestrian</span></td>
+              <td data-label="Fatalities" class="rc-fat">1</td>
+            </tr>
+            <tr data-county="Kent">
+              <td class="rc-id" data-label="Case number">100099</td>
+              <td data-label="County" data-city="Smyrna">Kent</td>
+              <td data-label="City">Smyrna</td>
+              <td data-label="Crash date" data-time="05:48" class="rc-date">Oct 11, 2024</td>
+              <td data-label="Time" class="rc-time is-night">05:48</td>
+              <td data-label="Road / Highway" class="rc-road">US-13</td>
+              <td data-label="Collision type"><span class="rc-type is-ped">Single/non-collision: Pedestrian</span></td>
+              <td data-label="Fatalities" class="rc-fat">1</td>
+            </tr>
+            </tbody>
+          </table>
+          <p class="recs-empty" hidden>No crashes match that search.</p>
+        </div>
+        <div class="recs-foot">
+          <p class="recs-count" aria-live="polite"></p>
+          <div class="recs-pager"><button type="button" data-page="prev">Previous</button><span class="recs-pages"></span><button type="button" data-page="next">Next</button></div>
+        </div>
+      </div>
+      <p class="recs-src">Source: <a href="https://static.nhtsa.gov/nhtsa/downloads/FARS/2024/National/FARS2024NationalCSV.zip" rel="noopener" target="_blank">NHTSA FARS 2024 Annual Report File</a></p>
+    </div>
+  </section>
+
+  <section class="inter" id="i-hour" aria-label="Deadliest hour: 9p–10p">
+    <div class="inter-wrap">
+      <div class="inter-copy">
+        <p class="inter-l">Deadliest hour</p>
+        <p class="inter-big" data-final="9p–10p">9p–10p</p>
+        <p class="inter-note">49 crashes</p>
+        <p class="inter-cap">Each segment is one hour of the day.<br><span>Source: NHTSA FARS, 2020–2024</span></p>
+      </div>
+      <canvas class="inter-cv" aria-hidden="true"></canvas>
+    </div>
+  </section>
+
+  <section id="faq" class="faq" aria-labelledby="faq-title">
+    <div class="amb amb-glow" aria-hidden="true"></div>
+    <div class="faq-wrap">
+      <header class="faq-head">
+        <p class="eyebrow">Questions</p>
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <p class="faq-topic">Delaware Accident Report - FAQs</p>
+        <div class="faq-help">
+          <a class="btn primary" href="#get-report">Get my report</a>
+          <a class="faq-phone" href="tel:+14156293438">415-629-3438</a>
+        </div>
+      </header>
+      <div class="faq-list">
+          <div class="faq-item open">
+            <h3><button type="button" aria-expanded="true" aria-controls="faq-a0"><span class="faq-n">01</span><span class="faq-q">How Do I Find My Accident Report in Delaware?</span><span class="faq-ic" aria-hidden="true"></span></button></h3>
+            <div class="faq-a" id="faq-a0"><div class="faq-in"><div class="faq-prose"><p>You can get a copy of your <strong>Delaware police report</strong> at AccidentReports.com, or you can go through the Delaware State Police. The Delaware State Police offers one way to get a copy of your crash report.</p>
+<h3>By Mail</h3>
+<p>Visit the Delaware State Police Department’s website to download and print a copy of their Collision Information Exchange Form. In addition to the form, you must include:</p>
+<ul>
+<li>Accident information, such as your full name, the time, date, and location of the accident</li>
+<li>Payment for the collision report</li>
+<li>A self-addressed stamped envelope</li>
+</ul>
+<p>Mail your request to:</p>
+<address>Delaware State Police<br>Traffic Operations Section<br>P.O. Box 430<br>Dover, DE 19903</address>
+<h3>Other Options from the DSP</h3>
+<p>Unfortunately, the department does not allow in-person record requests for crash reports and does not offer electronic vehicle crash reports at this time.</p></div></div></div>
+          </div>
+          <div class="faq-item">
+            <h3><button type="button" aria-expanded="false" aria-controls="faq-a1"><span class="faq-n">02</span><span class="faq-q">When Will My Traffic collision Report Be Available?</span><span class="faq-ic" aria-hidden="true"></span></button></h3>
+            <div class="faq-a" id="faq-a1"><div class="faq-in"><div class="faq-prose"><p>You should receive a copy of your motor vehicle crash report within fourteen business days unless there is an active accident investigation. If you have not received your report after this time, contact the Delaware State Police during regular business hours:</p>
+<p class="faq-contact"><a href="tel:+13027395931">Phone: (302) 739-5931.</a> Office hours are Monday-Friday from 8 am to 4 pm.</p></div></div></div>
+          </div>
+          <div class="faq-item">
+            <h3><button type="button" aria-expanded="false" aria-controls="faq-a2"><span class="faq-n">03</span><span class="faq-q">How Much Do Copies of Crime Reports Cost?</span><span class="faq-ic" aria-hidden="true"></span></button></h3>
+            <div class="faq-a" id="faq-a2"><div class="faq-in"><div class="faq-prose"><p>Copies of crime reports for traffic incidents are $25.00 per copy. For a fatal accident, reports are $60.00 per copy. Accepted forms of payment include money order or personal check made payable to the Delaware State Police Department.</p></div></div></div>
+          </div>
+          <div class="faq-item">
+            <h3><button type="button" aria-expanded="false" aria-controls="faq-a3"><span class="faq-n">04</span><span class="faq-q">What Information is in a Motor Vehicle Crash Report?</span><span class="faq-ic" aria-hidden="true"></span></button></h3>
+            <div class="faq-a" id="faq-a3"><div class="faq-in"><div class="faq-prose"><ul>
+<li>The reporting police officer’s opinion concerning who they believe was negligent</li>
+<li>A diagram of the auto accident scene</li>
+<li>Time, date, of the automobile accident</li>
+<li>Location of the motor vehicle collision</li>
+<li>Contact information for all parties involved in the motor vehicle collision</li>
+<li>Insurance policy information</li>
+<li>Accident type (Uber, scooter, pedestrian, motorcycle collision, semi-truck crash, head-on collision, rollover, etc.)</li>
+<li>License plate numbers</li>
+<li>Driver’s license numbers</li>
+<li>Vehicle registration information</li>
+<li>Vehicle identification number</li>
+<li>Any citations issued or arrests made (DUI, DWI, speeding, no seatbelt, etc.)</li>
+<li>Description of personal injuries sustained in the motor vehicle collision</li>
+<li>Description of motor vehicle damage and other property damage</li>
+<li>Anything that may have contributed to the auto accident, such as a bicyclist, poor weather conditions, poor road conditions, road debris, animals, broken or missing traffic lights or signs</li>
+</ul></div></div></div>
+          </div>
+          <div class="faq-item">
+            <h3><button type="button" aria-expanded="false" aria-controls="faq-a4"><span class="faq-n">05</span><span class="faq-q">Who Can Get an Unredacted Traffic Police Report?</span><span class="faq-ic" aria-hidden="true"></span></button></h3>
+            <div class="faq-a" id="faq-a4"><div class="faq-in"><div class="faq-prose"><ul>
+<li>All parties involved in the motor vehicle crash</li>
+<li>Insurance companies</li>
+<li>Legal representatives</li>
+<li>The parents or legal guardian of a minor involved in the car crash</li>
+</ul></div></div></div>
+          </div>
+          <div class="faq-item">
+            <h3><button type="button" aria-expanded="false" aria-controls="faq-a5"><span class="faq-n">06</span><span class="faq-q">Why Do I Need to Get a Copy of My Traffic collision Police Report?</span><span class="faq-ic" aria-hidden="true"></span></button></h3>
+            <div class="faq-a" id="faq-a5"><div class="faq-in"><div class="faq-prose"><p>A collision report contains information that you can use to support your accident claim for compensation, such as:</p>
+<ul>
+<li>The police officer’s opinion in regard to who they believe was at fault for the collision</li>
+<li>A diagram of the accident scene</li>
+<li>A description of the bodily injuries sustained in the accident</li>
+<li>A description of vehicle damage and other property damage</li>
+</ul>
+<p>An experienced accident attorney can use this information to build a strong case and effectively negotiate a full and fair settlement for damages.</p>
+<h3><b>Filing an Insurance claim or Personal injury Lawsuit</b></h3>
+<p>If you decide to hire a law firm, a personal injury attorney can help you file an insurance claim or personal injury lawsuit to pursue compensation for your pain and suffering, lost wages, vehicle damage, and other accident-related expenses. An experienced accident attorney can use this information in a car crash report to build a strong case and effectively negotiate a full and fair settlement for damages.</p></div></div></div>
+          </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="closing" aria-labelledby="cl-title">
+    <svg class="cl-road" viewBox="0 170 1440 350" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="clFade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fb6ee" stop-opacity="0"/><stop offset="1" stop-color="#9fb6ee" stop-opacity=".35"/></linearGradient>
+        <radialGradient id="clTail"><stop offset="0" stop-color="#ff3b3f" stop-opacity=".95"/><stop offset=".25" stop-color="#ff3b3f" stop-opacity=".35"/><stop offset="1" stop-color="#ff3b3f" stop-opacity="0"/></radialGradient>
+        <linearGradient id="clTreeFade" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".3" stop-color="#fff" stop-opacity="1"/><stop offset=".7" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+        <mask id="clTreeMask"><rect x="0" y="170" width="1440" height="100" fill="url(#clTreeFade)"/></mask>
+        <radialGradient id="clSky" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff3b3f" stop-opacity=".32"/><stop offset=".45" stop-color="#d8232a" stop-opacity=".1"/><stop offset="1" stop-color="#d8232a" stop-opacity="0"/></radialGradient>
+        <linearGradient id="clStreak" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff3b3f" stop-opacity=".55"/><stop offset="1" stop-color="#ff3b3f" stop-opacity="0"/></linearGradient>
+        <radialGradient id="clHaze" cx=".5" cy="1" r=".7"><stop offset="0" stop-color="#1a2246" stop-opacity=".45"/><stop offset="1" stop-color="#1a2246" stop-opacity="0"/></radialGradient>
+      </defs>
+      <rect y="170" width="1440" height="350" fill="url(#clHaze)"/>
+      <ellipse cx="720" cy="250" rx="520" ry="70" fill="url(#clSky)"/>
+      <path d="M0.0 251L4.0 242.6L7.9 251ZM6.4 251L9.2 236.4L12.1 251ZM10.3 251L13.1 236.9L15.9 251ZM13.5 251L17.9 243.9L22.4 251ZM18.7 251L23.1 231.8L27.5 251ZM24.0 251L27.5 235.0L31.0 251ZM30.5 251L35.6 238.7L40.7 251ZM40.1 251L42.8 231.3L45.5 251ZM43.7 251L46.8 243.1L50.0 251ZM47.9 251L54.1 242.1L60.3 251ZM57.6 251L63.0 239.0L68.3 251ZM65.9 251L68.6 244.0L71.4 251ZM69.4 251L74.9 238.2L80.5 251ZM76.9 251L82.0 237.7L87.2 251ZM83.8 251L89.8 233.8L95.9 251ZM91.6 251L96.7 236.6L101.8 251ZM100.8 251L106.6 240.4L112.4 251ZM111.7 251L114.7 238.3L117.8 251ZM116.9 251L120.0 237.2L123.2 251ZM120.5 251L126.0 232.8L131.5 251ZM129.0 251L135.5 240.0L141.9 251ZM139.7 251L144.9 235.7L150.1 251ZM147.3 251L153.6 229.9L159.8 251ZM156.6 251L162.1 244.0L167.6 251ZM165.7 251L171.1 229.1L176.5 251ZM175.2 251L179.0 238.8L182.8 251ZM181.4 251L184.0 237.6L186.6 251ZM184.6 251L187.6 244.1L190.7 251ZM189.8 251L192.9 241.0L196.0 251ZM194.1 251L200.6 243.7L207.0 251ZM203.5 251L208.5 230.9L213.5 251ZM212.2 251L218.6 240.5L225.0 251ZM221.4 251L225.5 230.9L229.6 251ZM229.1 251L232.3 242.2L235.4 251ZM233.2 251L236.7 237.2L240.3 251ZM238.7 251L242.4 244.9L246.1 251ZM244.0 251L248.2 235.9L252.3 251ZM251.8 251L257.4 236.8L263.0 251ZM260.7 251L266.3 244.1L271.8 251ZM270.8 251L276.8 231.0L282.8 251ZM281.2 251L285.5 238.6L289.8 251ZM286.3 251L291.6 244.0L297.0 251ZM292.5 251L295.9 242.4L299.3 251ZM297.2 251L299.9 245.0L302.7 251ZM300.5 251L303.5 239.2L306.4 251ZM303.8 251L310.3 235.2L316.7 251ZM311.7 251L315.3 239.4L319.0 251ZM316.7 251L319.8 231.4L322.8 251ZM322.5 251L327.1 237.3L331.7 251ZM327.9 251L330.9 239.5L333.8 251ZM331.8 251L338.0 242.4L344.2 251ZM338.7 251L345.5 236.5L352.3 251ZM347.0 251L351.9 244.6L356.9 251ZM354.5 251L361.4 231.2L368.3 251ZM366.0 251L369.6 239.1L373.3 251ZM370.5 251L376.5 236.5L382.4 251ZM380.8 251L384.8 241.4L388.8 251ZM387.8 251L394.7 231.4L401.6 251ZM399.9 251L406.0 233.2L412.2 251ZM407.8 251L412.6 239.3L417.4 251ZM413.2 251L415.8 240.5L418.5 251ZM416.6 251L422.3 229.7L427.9 251ZM424.8 251L431.5 229.2L438.3 251ZM437.3 251L441.5 241.5L445.6 251ZM442.7 251L446.0 241.7L449.4 251ZM448.1 251L454.6 231.6L461.2 251ZM457.8 251L463.2 232.2L468.7 251ZM464.1 251L469.6 230.4L475.1 251ZM473.6 251L479.5 237.4L485.3 251ZM480.9 251L486.9 239.7L493.0 251ZM491.4 251L498.3 238.7L505.2 251ZM501.2 251L507.9 233.4L514.7 251ZM509.5 251L512.6 242.6L515.7 251ZM515.1 251L521.3 242.7L527.4 251ZM525.9 251L532.8 234.5L539.8 251ZM535.5 251L540.4 242.9L545.4 251ZM541.0 251L547.9 234.6L554.7 251ZM551.4 251L558.1 238.1L564.8 251ZM563.5 251L569.7 241.7L575.9 251ZM571.6 251L575.4 241.6L579.2 251ZM577.6 251L581.2 239.4L584.9 251ZM582.0 251L588.6 241.0L595.2 251ZM591.7 251L596.8 234.6L601.9 251ZM599.0 251L605.7 240.6L612.3 251ZM609.1 251L614.0 246.7L618.9 251ZM616.2 251L619.5 247.1L622.8 251ZM622.0 251L625.2 242.9L628.5 251ZM627.5 251L632.5 244.9L637.5 251ZM635.1 251L640.1 241.9L645.1 251ZM641.0 251L646.0 246.5L651.0 251ZM647.6 251L653.6 245.4L659.6 251ZM778.2 251L781.4 243.8L784.5 251ZM784.1 251L787.6 242.4L791.1 251ZM789.1 251L793.7 241.2L798.4 251ZM797.3 251L800.6 244.6L803.8 251ZM802.2 251L806.2 246.1L810.3 251ZM807.7 251L813.4 247.3L819.2 251ZM816.5 251L821.0 247.0L825.5 251ZM822.7 251L828.0 241.2L833.3 251ZM828.8 251L835.7 237.1L842.6 251ZM841.8 251L844.8 242.7L847.7 251ZM845.2 251L851.2 242.1L857.2 251ZM852.4 251L856.8 232.5L861.2 251ZM860.1 251L863.8 243.0L867.4 251ZM866.8 251L871.9 233.8L877.0 251ZM872.8 251L875.5 234.0L878.3 251ZM876.7 251L879.6 230.0L882.4 251ZM881.3 251L887.4 243.7L893.5 251ZM892.2 251L895.0 231.2L897.8 251ZM896.3 251L900.3 236.2L904.3 251ZM903.7 251L907.4 242.9L911.1 251ZM909.3 251L912.9 243.2L916.5 251ZM913.7 251L916.5 241.8L919.2 251ZM917.4 251L921.3 232.8L925.1 251ZM922.6 251L927.3 242.2L932.1 251ZM929.1 251L931.7 241.0L934.3 251ZM932.0 251L937.8 236.2L943.6 251ZM939.2 251L943.9 230.0L948.5 251ZM944.7 251L950.9 238.1L957.1 251ZM954.0 251L960.2 238.7L966.5 251ZM963.4 251L969.0 229.3L974.6 251ZM971.1 251L977.3 233.7L983.6 251ZM981.1 251L985.5 239.4L989.8 251ZM986.1 251L989.2 243.9L992.2 251ZM991.3 251L994.9 242.4L998.6 251ZM995.6 251L1001.8 231.1L1008.1 251ZM1005.8 251L1009.6 241.1L1013.4 251ZM1010.9 251L1015.4 242.5L1020.0 251ZM1017.5 251L1021.2 229.6L1024.9 251ZM1024.4 251L1029.4 241.1L1034.4 251ZM1033.7 251L1037.6 239.3L1041.5 251ZM1038.0 251L1042.2 237.4L1046.5 251ZM1044.4 251L1047.8 236.9L1051.2 251ZM1048.1 251L1051.8 243.6L1055.5 251ZM1053.4 251L1056.0 244.6L1058.7 251ZM1057.0 251L1060.5 235.6L1064.1 251ZM1062.4 251L1068.2 234.5L1074.1 251ZM1072.2 251L1078.7 238.8L1085.1 251ZM1081.0 251L1087.9 242.6L1094.8 251ZM1092.6 251L1098.0 244.3L1103.4 251ZM1102.2 251L1108.7 235.0L1115.2 251ZM1113.2 251L1119.3 242.8L1125.5 251ZM1122.5 251L1127.3 231.6L1132.0 251ZM1130.8 251L1137.0 235.7L1143.3 251ZM1142.1 251L1147.7 233.9L1153.2 251ZM1149.3 251L1151.9 242.9L1154.5 251ZM1152.9 251L1155.9 231.6L1158.9 251ZM1157.5 251L1162.8 235.0L1168.2 251ZM1166.3 251L1171.0 244.9L1175.7 251ZM1174.5 251L1180.3 237.0L1186.2 251ZM1183.4 251L1188.9 243.9L1194.4 251ZM1192.7 251L1196.3 243.8L1199.9 251ZM1197.4 251L1203.2 241.7L1209.0 251ZM1207.2 251L1214.1 237.1L1221.0 251ZM1216.9 251L1221.6 234.1L1226.2 251ZM1224.9 251L1230.1 234.7L1235.4 251ZM1231.0 251L1234.2 240.9L1237.3 251ZM1236.4 251L1240.2 235.9L1244.1 251ZM1240.7 251L1243.4 240.7L1246.2 251ZM1245.2 251L1250.8 234.2L1256.4 251ZM1252.7 251L1257.5 237.6L1262.3 251ZM1259.8 251L1262.8 230.7L1265.9 251ZM1263.6 251L1270.5 230.0L1277.4 251ZM1271.3 251L1275.9 231.9L1280.4 251ZM1279.9 251L1284.4 240.7L1288.9 251ZM1285.6 251L1292.3 241.6L1299.1 251ZM1296.2 251L1299.3 236.6L1302.4 251ZM1302.0 251L1305.1 231.9L1308.2 251ZM1306.7 251L1313.2 233.7L1319.7 251ZM1315.0 251L1321.6 237.2L1328.1 251ZM1322.3 251L1324.9 237.1L1327.4 251ZM1326.0 251L1329.9 242.7L1333.7 251ZM1331.3 251L1335.2 231.6L1339.2 251ZM1335.6 251L1341.5 231.6L1347.4 251ZM1342.7 251L1349.3 233.6L1356.0 251ZM1354.8 251L1358.6 239.0L1362.4 251ZM1360.2 251L1367.2 235.6L1374.2 251ZM1369.9 251L1374.3 240.6L1378.8 251ZM1374.9 251L1377.9 231.6L1380.9 251ZM1378.9 251L1385.6 241.0L1392.3 251ZM1387.7 251L1392.5 242.0L1397.3 251ZM1394.4 251L1401.2 230.9L1408.0 251ZM1406.3 251L1411.6 230.4L1417.0 251ZM1416.2 251L1421.2 233.5L1426.1 251ZM1421.9 251L1427.7 237.8L1433.4 251ZM1431.7 251L1437.1 240.4L1442.5 251ZM1437.9 251L1444.5 243.0L1451.2 251Z" fill="#04050c" mask="url(#clTreeMask)"/>
+      <path d="M720 250 L-120 520 M720 250 L1560 520" stroke="url(#clFade)" stroke-width="2" fill="none"/>
+      <path d="M720 250 L40 520 M720 250 L1400 520" stroke="#9fb6ee" stroke-opacity=".07" stroke-width="1" fill="none"/>
+      <g class="cl-move"></g>
+      <g class="cl-car">
+        <circle cx="720" cy="246.9" r="80" fill="url(#clTail)" opacity=".3"/>
+        <ellipse cx="720" cy="270.5" rx="32" ry="2.5" fill="#000" opacity=".7"/>
+        <image href="world/closing_car.webp" x="692" y="227.2" width="56" height="42.8"/>
+        <rect x="698.5" y="271" width="3" height="40" fill="url(#clStreak)"/><rect x="734.6" y="271" width="3" height="40" fill="url(#clStreak)"/>
+        <g class="cl-tails">
+          <circle cx="700.0" cy="246.9" r="20" fill="url(#clTail)"/><circle cx="736.1" cy="246.9" r="20" fill="url(#clTail)"/>
+        </g>
+      </g>
+    </svg>
+    <div class="cl-inner">
+      <h2 id="cl-title">Need your Delaware accident report?</h2>
+      <p class="cl-text">Tell us the crash date and the responding agency and we will help you find the report.</p>
+      <div class="cl-actions">
+        <a class="btn primary cl-btn" href="#get-report">Get my free report</a>
+        <a class="cl-phone" href="tel:+14156293438"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>415-629-3438</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="foot">
+  <div class="foot-wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a class="logo" href="/">Accident<span>Reports</span><small>.com</small></a>
+        <ul class="foot-contact">
+          <li><span>382 NE 191st St, PMB 80775, Miami, FL 33179-3899</span></li>
+          <li><a href="tel:+14156293438">415-629-3438</a></li>
+          <li><a href="https://accidentreports.com/contact/">Contact us</a></li>
+        </ul>
+      </div>
+      <div class="foot-col"><p class="foot-h">Reports</p><ul><li><a href="https://accidentreports.com/find-my-report/">Find My Report</a></li><li><a href="https://accidentreports.com/united-states/">Reports by State</a></li><li><a href="https://accidentreports.com/counties/">Reports by County</a></li><li><a href="https://accidentreports.com/police-report/">Police Reports</a></li></ul></div>
+      <div class="foot-col"><p class="foot-h">Browse</p><ul><li><a href="https://accidentreports.com/car-accident-statistics/">Car Accident Statistics</a></li><li><a href="https://accidentreports.com/car-accidents-today/">Car Accidents Today</a></li><li><a href="https://accidentreports.com/car-accident-statistics/texas/">Texas Statistics</a></li><li><a href="https://accidentreports.com/united-states/alabama/">Alabama Reports</a></li><li><a href="https://accidentreports.com/cities/huntsville/">Huntsville Reports</a></li><li><a href="https://accidentreports.com/accident-blog/">Guides</a></li></ul></div>
+      <div class="foot-col"><p class="foot-h">Company</p><ul><li><a href="https://accidentreports.com/about/">About</a></li><li><a href="https://accidentreports.com/contact/">Contact</a></li><li><a href="https://accidentreports.com/partnerships/">Partnerships</a></li><li><a href="https://accidentreports.com/disclaimer/">Disclaimer</a></li><li><a href="https://accidentreports.com/terms-and-conditions/">Terms and Conditions</a></li></ul></div>
+    </div>
+    <p class="foot-note">Note: AccidentReports.com is not a law firm or a lawyer referral service. Attorneys appearing on AccidentReports.com have paid an advertising fee. Using AccidentReports.com is not intended to and does not create an attorney-client relationship between a Subscriber Attorney and any Requestors. This website is a pooled attorney advertisement. The information contained on AccidentReports.com is not legal advice and the subscriber attorneys listed do not in any way constitute a referral or endorsement by this site. <a href="https://accidentreports.com/disclaimer/">Read the full disclaimer</a>.</p>
+    <div class="foot-bottom">
+      <a href="https://www.dmca.com/Protection/Status.aspx?ID=9b302fb5-8101-4b81-8d45-3bef4abf2fca" rel="noopener" target="_blank">DMCA protected</a>
+      <p>&copy; 2026 Accidentreports.com. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+
+<script src="https://link.caseengine.ai/js/form_embed.js"></script>   <!-- resizes the Case Engine form iframe to its content, as on the live page -->
+<script type="module" src="main.js"></script>
+<script src="lower.js" defer></script>
+</body>
+</html>
